@@ -1,0 +1,7 @@
+datasets
+transformers
+sentencepiece
+pdfminer.six
+python-docx
+tqdm
+openai
